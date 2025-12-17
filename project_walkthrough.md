@@ -46,4 +46,4 @@ A continuación se describen los componentes fundamentales del proyecto y su fun
 
 1.  **Entrenar**: Ejecutar las celdas finales de `notebooks/CasPractic.ipynb` -> Genera `models/churn-model.pck`.
 2.  **Servir**: Ejecutar `churn_predict_app.py` -> Inicia el servidor web escuchando en el puerto 8000.
-3.  **Consumir**: Ejecutar `test_server.py` -> Envía datos al servidor y recibe la predicción.
+3.  **Consumir**: Ejecutar todas las celdas de `/notebooks/client.ipynb` -> Envía datos al servidor y recibe la predicción.
